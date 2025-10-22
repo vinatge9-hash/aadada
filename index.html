@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elevate Fitness Co. — Home</title>
+  <meta name="description" content="Elevate Fitness Co. — Guided programs, world-class coaching, and a modern gym experience for busy professionals and athletes." />
+  <meta property="og:title" content="Elevate Fitness Co. — Home" />
+  <meta property="og:description" content="Guided programs, coaching, and a modern gym experience." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://example.com/" />
+  <meta property="og:image" content="https://images.pexels.com/photos/6944227/pexels-photo-6944227.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0F766E',
+            secondary: '#4F46E5',
+            accent: '#F59E0B'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial; }
+    h1, h2, h3, h4, h5, h6 { font-family: 'Poppins', sans-serif; }
+  </style>
+</head>
+<body class="text-neutral-800">
+  <!-- Skip to content -->
+  <a href="#main" class="sr-only focus:not-sr-only absolute left-4 top-4 bg-teal-600 text-white px-3 py-2 rounded" aria-label="Skip to content">Skip to content</a>
+
+  <!-- Header / Navigation -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-neutral-200">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="/index.html" class="flex items-center gap-2 text-teal-700 hover:opacity-90" aria-label="Elevate Fitness Co. Home">
+        <span class="text-2xl font-bold tracking-tight">Elevate Fitness Co.</span>
+      </a>
+      <nav aria-label="Main navigation" class="hidden md:flex space-x-6">
+        <a href="/index.html" class="text-gray-700 hover:text-teal-700">Home</a>
+        <a href="/about.html" class="text-gray-700 hover:text-teal-700">About</a>
+        <a href="/program.html" class="text-gray-700 hover:text-teal-700">Programs</a>
+        <a href="/contact.html" class="text-gray-700 hover:text-teal-700">Contact</a>
+      </nav>
+      <a href="/contact.html" class="hidden md:inline-block bg-gradient-to-r from-primary to-secondary text-white px-5 py-2 rounded-full font-semibold hover:shadow-lg transition-all">Get Started</a>
+      <button id="mobileMenuBtn" class="md:hidden text-gray-700 focus:outline-none" aria-label="Open menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"></path><path d="M3 12h18"></path><path d="M3 18h18"></path></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden bg-white border-t border-neutral-200">
+      <a href="/index.html" class="block px-4 py-2 text-sm">Home</a>
+      <a href="/about.html" class="block px-4 py-2 text-sm">About</a>
+      <a href="/program.html" class="block px-4 py-2 text-sm">Programs</a>
+      <a href="/contact.html" class="block px-4 py-2 text-sm">Contact</a>
+      <a href="/contact.html" class="block px-4 py-2 text-sm bg-teal-50">Get Started</a>
+    </div>
+  </header>
+
+  <main id="main" class="min-h-screen">
+    <!-- Hero -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden" aria-label="Hero">
+      <div class="absolute inset-0 z-0">
+        <img src="https://images.pexels.com/photos/7005758/pexels-photo-7005758.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Elevate Fitness Co. Hero Background" class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-r from-black via-black to-black/40"></div>
+      </div>
+      <div class="relative z-10 max-w-4xl mx-auto px-6 text-center">
+        <h1 class="text-5xl md:text-7xl font-bold text-white mb-6">Elevate Your Performance</h1>
+        <p class="text-white/90 text-xl md:text-2xl max-w-2xl mx-auto mb-8">Guided programs, world-class coaching, and a modern gym experience for busy professionals and athletes.</p>
+        <a href="/contact.html" class="inline-block bg-gradient-to-r from-primary to-secondary text-white px-10 py-4 rounded-full font-semibold text-lg hover:scale-105 hover:shadow-2xl transition-all duration-300" aria-label="Get started now">Get Started</a>
+      </div>
+    </section>
+
+    <!-- Program Highlights -->
+    <section aria-label="Program highlights" class="py-16 md:py-24">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Card 1 -->
+          <article class="bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col">
+            <div class="mb-4 h-12 w-12 flex items-center justify-center rounded-full bg-teal-100 text-teal-700" aria-label="Icon">🏋️</div>
+            <h3 class="text-xl font-semibold mb-2">Guided Fit Programs</h3>
+            <p class="text-sm text-neutral-600 mb-4">Structured programs designed for busy professionals, athletes, and enthusiasts.</p>
+            <a href="/program.html#guided-fit" class="mt-auto text-teal-700 hover:underline">Learn more</a>
+          </article>
+          <!-- Card 2 -->
+          <article class="bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col">
+            <div class="mb-4 h-12 w-12 flex items-center justify-center rounded-full bg-teal-100 text-teal-700" aria-label="Icon">💪</div>
+            <h3 class="text-xl font-semibold mb-2">Personal Training</h3>
+            <p class="text-sm text-neutral-600 mb-4">One-on-one coaching with certified trainers to hit your goals faster.</p>
+            <a href="/contact.html" class="mt-auto text-teal-700 hover:underline">Book a session</a>
+          </article>
+          <!-- Card 3 -->
+          <article class="bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col">
+            <div class="mb-4 h-12 w-12 flex items-center justify-center rounded-full bg-teal-100 text-teal-700" aria-label="Icon">👥</div>
+            <h3 class="text-xl font-semibold mb-2">Group Classes</h3>
+            <p class="text-sm text-neutral-600 mb-4">High-energy classes for motivation, accountability, and momentum.</p>
+            <a href="/program.html" class="mt-auto text-teal-700 hover:underline">See schedule</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Proof Carousel -->
+    <section aria-label="Testimonials" class="py-12">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="relative overflow-hidden rounded-2xl shadow-lg bg-white">
+          <div id="slideContainer" class="p-6" aria-live="polite">
+            <blockquote class="italic text-neutral-700">"Elevate Fitness Co. helped me stay consistent even with a demanding schedule."</blockquote>
+            <p class="mt-2 text-sm text-neutral-600">Alex R., Senior Accountant</p>
+          </div>
+          <div class="flex justify-between items-center border-t border-neutral-200 px-6 py-3">
+            <button id="prevBtn" aria-label="Previous testimonial" class="px-3 py-2 rounded-md bg-neutral-100 hover:bg-neutral-200">Prev</button>
+            <button id="nextBtn" aria-label="Next testimonial" class="px-3 py-2 rounded-md bg-neutral-100 hover:bg-neutral-200">Next</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section aria-label="Newsletter" class="bg-teal-600 text-white py-12">
+      <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-6 items-center">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-semibold mb-2">Stay in the loop with Elevate</h2>
+          <p class="text-sm opacity-90">Get monthly workouts, tips, and facility updates right in your inbox.</p>
+        </div>
+        <form class="flex flex-col sm:flex-row" onsubmit="return false;" aria-label="Newsletter signup">
+          <input type="email" placeholder="Enter your email" aria-label="Email address" required class="w-full sm:flex-1 rounded-md px-4 py-3 text-black" />
+          <button class="mt-3 sm:mt-0 sm:ml-4 bg-white text-teal-700 font-semibold px-6 py-3 rounded-md hover:shadow-md transition-all">Join Newsletter</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-neutral-900 text-neutral-100 py-8">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4 md:gap-0">
+      <span class="text-sm">© Elevate Fitness Co. 2025</span>
+      <nav aria-label="Footer social links" class="flex gap-4">
+        <a href="https://instagram.com/elevatefitness" aria-label="Instagram" class="hover:text-teal-300">Instagram</a>
+        <a href="https://facebook.com/elevatefitness" aria-label="Facebook" class="hover:text-teal-300">Facebook</a>
+        <a href="https://youtube.com/elevatefitness" aria-label="YouTube" class="hover:text-teal-300">YouTube</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const btn = document.getElementById('mobileMenuBtn');
+    const menu = document.getElementById('mobileMenu');
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+
+    // Simple testimonials carousel
+    const slides = [
+      {
+        quote: 'Elevate Fitness Co. helped me stay consistent even with a demanding schedule.',
+        author: 'Alex R.',
+        role: 'Senior Accountant',
+        img: 'https://pixabay.com/get/g908cf41bd2b893cfe2e6367108b43f6242959713111f9c1e1e570c6f1cfd988a20f4ec548a778fcf20bc75ee6effa5b4bf280ce5c428ac0fbe3cbd3ffacc8dcd_640.jpg'
+      },
+      {
+        quote: 'The programs are smart, scalable, and truly fit my lifestyle.',
+        author: 'Jamie L.',
+        role: 'Athlete',
+        img: 'https://pixabay.com/get/g45b75c787765a175a2e424e65b8912500bba4604450f2925412701211bb774455b6295ff0daddc64ed4abd98fd0aaec8005aa910ecf0cbcc80b2b415b4904af6_640.jpg'
+      },
+      {
+        quote: 'World-class coaching in a modern gym environment. Highly recommended.',
+        author: 'Priya S.',
+        role: 'Physique Enthusiast',
+        img: 'https://images.pexels.com/photos/4511649/pexels-photo-4511649.jpeg?auto=compress&cs=tinysrgb&h=650&w=940'
+      }
+    ];
+    let idx = 0;
+    const slideContainer = document.getElementById('slideContainer');
+    const render = () => {
+      const s = slides[idx];
+      slideContainer.innerHTML = `<blockquote class="italic text-neutral-700">"${s.quote}"</blockquote><p class="mt-2 text-sm text-neutral-600">${s.author}, ${s.role}</p>`;
+    };
+    document.getElementById('prevBtn').addEventListener('click', () => { idx = (idx + slides.length - 1) % slides.length; render(); });
+    document.getElementById('nextBtn').addEventListener('click', () => { idx = (idx + 1) % slides.length; render(); });
+    setInterval(() => { idx = (idx + 1) % slides.length; render(); }, 5000);
+    render();
+  </script>
+</body>
+</html>
