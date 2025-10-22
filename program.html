@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elevate Fitness Co. — Programs</title>
+  <meta name="description" content="Explore Dynamic Training Programs, coaching options, and pricing." />
+  <meta property="og:title" content="Elevate Fitness Co. — Programs" />
+  <meta property="og:description" content="Dynamic training programs for all levels." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://example.com/program.html" />
+  <meta property="og:image" content="https://images.pexels.com/photos/34352329/pexels-photo-34352329.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { primary: '#0F766E', secondary: '#4F46E5', accent: '#F59E0B' } } } }
+  </script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    h1,h2,h3,h4 { font-family: 'Poppins', sans-serif; }
+  </style>
+</head>
+<body class="text-neutral-800">
+  <a href="#main" class="sr-only focus:not-sr-only absolute left-4 top-4 bg-teal-600 text-white px-3 py-2 rounded" aria-label="Skip to content">Skip to content</a>
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-neutral-200">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="/index.html" class="text-teal-700 text-xl font-bold" aria-label="Elevate Fitness Co. Home">Elevate Fitness Co.</a>
+      <nav aria-label="Main navigation" class="hidden md:flex space-x-6">
+        <a href="/index.html" class="text-gray-700 hover:text-teal-700">Home</a>
+        <a href="/about.html" class="text-gray-700 hover:text-teal-700">About</a>
+        <a href="/program.html" class="text-gray-700 hover:text-teal-700">Programs</a>
+        <a href="/contact.html" class="text-gray-700 hover:text-teal-700">Contact</a>
+      </nav>
+      <a href="/contact.html" class="hidden md:inline-block bg-gradient-to-r from-primary to-secondary text-white px-5 py-2 rounded-full font-semibold">Get Started</a>
+      <button id="mobileMenuBtn" class="md:hidden" aria-label="Open menu">☰</button>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden bg-white border-t border-neutral-200">
+      <a href="/index.html" class="block px-4 py-2">Home</a>
+      <a href="/about.html" class="block px-4 py-2">About</a>
+      <a href="/program.html" class="block px-4 py-2">Programs</a>
+      <a href="/contact.html" class="block px-4 py-2">Contact</a>
+    </div>
+  </header>
+
+  <main id="main" class="min-h-screen">
+    <!-- Hero -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden" aria-label="Hero">
+      <div class="absolute inset-0 z-0">
+        <img src="https://images.pexels.com/photos/34164947/pexels-photo-34164947.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Programs hero background" class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-r from-black/40 to-black/20"></div>
+      </div>
+      <div class="relative z-10 max-w-4xl mx-auto px-6 text-center">
+        <h1 class="text-5xl md:text-7xl font-bold text-white mb-4">Dynamic Training Programs</h1>
+        <p class="text-white/90 text-lg md:text-xl mb-6">Personalized coaching, scalable plans, and classes designed for all levels.</p>
+        <a href="/program.html" class="inline-block bg-gradient-to-r from-teal-600 to-indigo-600 text-white px-8 py-4 rounded-full font-semibold text-lg hover:scale-105 transition-all duration-300" aria-label="View programs">View Programs</a>
+      </div>
+    </section>
+
+    <!-- Program Grid -->
+    <section id="program_grid" aria-label="Programs grid" class="py-16 md:py-24">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Program 1 -->
+          <article class="bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col">
+            <div class="h-12 w-12 flex items-center justify-center rounded-full bg-teal-100 mb-3" aria-label="Icon">🏁</div>
+            <h3 class="font-semibold text-lg mb-2">MoveLab Foundations</h3>
+            <span class="text-sm text-neutral-600 mb-2">Beginner</span>
+            <p class="text-sm text-neutral-600 mb-4">Foundational movement patterns with progressive overload.</p>
+            <p class="text-sm text-neutral-600 mb-4">Schedule: Mon/Wed/Fri 6:00am</p>
+            <a href="/program.html#move-lab-foundations" class="mt-auto text-teal-700 hover:underline">Learn more</a>
+          </article>
+          <!-- Program 2 -->
+          <article class="bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col">
+            <div class="h-12 w-12 flex items-center justify-center rounded-full bg-teal-100 mb-3" aria-label="Icon">⚡</div>
+            <h3 class="font-semibold text-lg mb-2">Power & Performance</h3>
+            <span class="text-sm text-neutral-600 mb-2">Intermediate</span>
+            <p class="text-sm text-neutral-600 mb-4">Strength and conditioning with power focus.</p>
+            <p class="text-sm text-neutral-600 mb-4">Schedule: Tue/Thu 5:45pm</p>
+            <a href="/program.html#power-performance" class="mt-auto text-teal-700 hover:underline">Learn more</a>
+          </article>
+          <!-- Program 3 -->
+          <article class="bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 p-6 flex flex-col">
+            <div class="h-12 w-12 flex items-center justify-center rounded-full bg-teal-100 mb-3" aria-label="Icon">🏃</div>
+            <h3 class="font-semibold text-lg mb-2">Athlete Off-Season</h3>
+            <span class="text-sm text-neutral-600 mb-2">Advanced</span>
+            <p class="text-sm text-neutral-600 mb-4">Sport-specific training to maintain and elevate performance.</p>
+            <p class="text-sm text-neutral-600 mb-4">Schedule: Mon/Wed 6:15pm</p>
+            <a href="/program.html#athlete-offseason" class="mt-auto text-teal-700 hover:underline">Learn more</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing & FAQ -->
+    <section id="pricing" aria-label="Pricing" class="py-16 md:py-24 bg-neutral-50">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-2xl md:text-3xl font-semibold mb-4">Pricing Plans</h2>
+        <p class="text-neutral-700 mb-8">Flexible options to match your goals and schedule.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Starter -->
+          <div class="bg-white rounded-2xl shadow-lg p-6 flex flex-col">
+            <span class="text-sm uppercase text-teal-700 mb-2">Starter</span>
+            <div class="text-4xl font-extrabold mb-2">$29<span class="text-sm font-medium">/mo</span></div>
+            <ul class="text-sm text-neutral-600 mb-4 space-y-2">
+              <li>2 group classes/week</li>
+              <li>1 30-min coaching session</li>
+              <li>Online workout library</li>
+            </ul>
+            <a href="/contact.html" class="mt-auto bg-teal-600 text-white px-4 py-2 rounded-md text-center">Choose Starter</a>
+          </div>
+          <!-- Pro (recommended) -->
+          <div class="bg-white rounded-2xl shadow-lg p-6 flex flex-col border-2 border-teal-600 relative">
+            <span class="text-sm uppercase text-teal-700 mb-2">Pro <span class="text-xs ml-1 px-2 py-0.5 bg-teal-100 text-teal-700 rounded">recommended</span></span>
+            <div class="text-4xl font-extrabold mb-2">$69<span class="text-sm font-medium">/mo</span></div>
+            <ul class="text-sm text-neutral-600 mb-4 space-y-2">
+              <li>Unlimited classes</li>
+              <li>Weekly 1:1 coaching</li>
+              <li>Nutrition guidance</li>
+            </ul>
+            <a href="/contact.html" class="mt-auto bg-teal-600 text-white px-4 py-2 rounded-md text-center">Choose Pro</a>
+          </div>
+          <!-- Elite -->
+          <div class="bg-white rounded-2xl shadow-lg p-6 flex flex-col">
+            <span class="text-sm uppercase text-teal-700 mb-2">Elite</span>
+            <div class="text-4xl font-extrabold mb-2">$129<span class="text-sm font-medium">/mo</span></div>
+            <ul class="text-sm text-neutral-600 mb-4 space-y-2">
+              <li>All-access + priority booking</li>
+              <li>24/7 coach chat</li>
+              <li>Personalized macro plan</li>
+            </ul>
+            <a href="/contact.html" class="mt-auto bg-teal-600 text-white px-4 py-2 rounded-md text-center">Choose Elite</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" aria-label="FAQ" class="py-12 md:py-16">
+      <div class="max-w-4xl mx-auto px-6">
+        <h2 class="text-2xl md:text-3xl font-semibold mb-4">Frequently Asked Questions</h2>
+        <details class="mb-4 p-4 bg-white rounded-xl shadow-md" open>
+          <summary class="cursor-pointer font-semibold">What is included in a coaching plan?</summary>
+          <p class="text-sm text-neutral-700 mt-2">A personalized workout plan, weekly check-ins, and progress tracking.</p>
+        </details>
+        <details class="mb-4 p-4 bg-white rounded-xl shadow-md">
+          <summary class="cursor-pointer font-semibold">Do you offer trials?</summary>
+          <p class="text-sm text-neutral-700 mt-2">Yes—new members can schedule a 1-week trial class package.</p>
+        </details>
+        <details class="p-4 bg-white rounded-xl shadow-md">
+          <summary class="cursor-pointer font-semibold">What equipment is available on-site?</summary>
+          <p class="text-sm text-neutral-700 mt-2">We provide free weights, machines, kettlebells, and a selection of cardio equipment.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-neutral-900 text-neutral-100 py-6">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4 md:gap-0">
+      <span class="text-sm">© Elevate Fitness Co. 2025</span>
+      <div class="flex gap-4">
+        <a href="#" class="text-sm">Privacy</a>
+        <a href="#" class="text-sm">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('mobileMenuBtn');
+    const menu = document.getElementById('mobileMenu');
+    btn && btn.addEventListener('click', () => { menu.classList.toggle('hidden'); });
+  </script>
+</body>
+</html>
